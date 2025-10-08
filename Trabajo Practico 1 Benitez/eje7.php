@@ -1,0 +1,2 @@
+<?php //Array Simple
+$colores = ["Rojo", "Verde", "Azul"]; echo $colores[0]; // Muestra "Rojo" ?>
